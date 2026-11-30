@@ -88,11 +88,11 @@ $ctaButtonHref = $ctaButtonHref ?? url('/registration');
                         <h4 class="font-bold text-[16px] md:text-[20px] leading-[28px] md:leading-[140%] text-white-neutral mb-[12px]">
                             Hubungi kami di
                         </h4>
-                        <div class="flex items-center justify-center md:justify-start gap-[8px]">
+                        <a href="https://wa.me/6281147807800" target="_blank" rel="noopener" aria-label="Hubungi kami lewat WhatsApp di +62 811-4780-7800" class="flex items-center justify-center md:justify-start gap-[8px] w-fit mx-auto md:mx-0 hover:opacity-80 transition-opacity">
                             <img src="<?= asset('images/vectors/vector_wa.png') ?>" alt="WhatsApp" class="w-[16px] h-[16px] md:w-[24px] md:h-[24px]">
                             <img src="<?= asset('images/vectors/vector_phone.png') ?>" alt="Phone" class="w-[16px] h-[16px] md:w-[24px] md:h-[24px]">
-                            <span class="font-normal text-[14px] md:text-[20px] leading-[24px] md:leading-[140%] text-white-neutral">+62 0812 3456 7890</span>
-                        </div>
+                            <span class="font-normal text-[14px] md:text-[20px] leading-[24px] md:leading-[140%] text-white-neutral">+62 811-4780-7800</span>
+                        </a>
                     </div>
                 </div>
                 
@@ -165,11 +165,11 @@ $ctaButtonHref = $ctaButtonHref ?? url('/registration');
                     <h4 class="font-bold text-[16px] md:text-[20px] leading-[28px] md:leading-[140%] text-white-neutral mb-[12px]">
                         Hubungi kami di
                     </h4>
-                    <div class="flex items-center justify-center md:justify-start gap-[8px]">
+                    <a href="https://wa.me/6281147807800" target="_blank" rel="noopener" aria-label="Hubungi kami lewat WhatsApp di +62 811-4780-7800" class="flex items-center justify-center md:justify-start gap-[8px] w-fit mx-auto md:mx-0 hover:opacity-80 transition-opacity">
                         <img src="<?= asset('images/vectors/vector_wa.png') ?>" alt="WhatsApp" class="w-[16px] h-[16px] md:w-[24px] md:h-[24px]">
                         <img src="<?= asset('images/vectors/vector_phone.png') ?>" alt="Phone" class="w-[16px] h-[16px] md:w-[24px] md:h-[24px]">
-                        <span class="font-normal text-[14px] md:text-[20px] leading-[24px] md:leading-[140%] text-white-neutral">+62 0812 3456 7890</span>
-                    </div>
+                        <span class="font-normal text-[14px] md:text-[20px] leading-[24px] md:leading-[140%] text-white-neutral">+62 811-4780-7800</span>
+                    </a>
                 </div>
             </div>
             
